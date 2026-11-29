@@ -33,15 +33,3 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
-
-# brainstorm mockups
-.superpowers/
-
-# design notes
-docs/superpowers/
-
-# the recorded product film
-/film
-
-# private tooling, kept in its own repository
-/private
