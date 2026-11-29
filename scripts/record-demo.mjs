@@ -173,7 +173,7 @@ async function record(name) {
   const park = { x: v.width * 0.5, y: v.height * 0.9 };
   await ev(`(() => {
     const style = document.createElement('style');
-    style.textContent = 'nextjs-portal, [data-sonner-toaster] { display: none !important }'
+    style.textContent = '[data-sonner-toaster] { display: none !important }'
       + ${JSON.stringify(v.css)}
       + '#demo-cursor { position: fixed; left: 0; top: 0; z-index: 2147483647; pointer-events: none; transition: transform .55s cubic-bezier(.4,0,.2,1); will-change: transform; }'
       + '#demo-cursor.press svg { transform: scale(.86); } #demo-cursor svg { transition: transform .12s; transform-origin: 4px 3px; filter: drop-shadow(0 2px 4px rgba(0,0,0,.5)); }'
