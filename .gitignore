@@ -47,3 +47,9 @@ next-env.d.ts
 
 # design notes
 docs/superpowers/
+
+# the recorded product film
+/film
+
+# private tooling, kept in its own repository
+/private
