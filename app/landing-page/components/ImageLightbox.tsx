@@ -1,7 +1,4 @@
-"use client";
-
 import * as Dialog from "@radix-ui/react-dialog";
-import Image from "next/image";
 import type { ReactNode } from "react";
 
 interface ImageLightboxProps {
@@ -46,12 +43,12 @@ export default function ImageLightbox({
           </div>
           {/* Scrolls both ways; the image keeps its height so text stays readable. */}
           <div className="min-h-0 flex-1 overflow-auto overscroll-contain px-4 pb-4">
-            <Image
+            <img
               src={src}
               alt={alt}
               width={width}
               height={height}
-              sizes="200vw"
+              decoding="async"
               className="h-[min(72vh,620px)] w-auto max-w-none rounded-lg border border-vf-line"
             />
           </div>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0c0e" />
+    <title>Editor · {{SITE_NAME}}</title>
+    <meta name="description" content="{{EDITOR_DESCRIPTION}}" />
+    <meta name="application-name" content="{{SITE_NAME}}" />
+    <link rel="canonical" href="{{SITE_URL}}/editor" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="{{SITE_URL}}/editor" />
+    <meta property="og:site_name" content="{{SITE_NAME}}" />
+    <meta property="og:title" content="{{SITE_NAME}}: {{SITE_TAGLINE}}" />
+    <meta property="og:description" content="{{SITE_DESCRIPTION}}" />
+    <meta property="og:image" content="{{SITE_URL}}/opengraph-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="{{SHARE_IMAGE_ALT}}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{SITE_NAME}}: {{SITE_TAGLINE}}" />
+    <meta name="twitter:description" content="{{SITE_DESCRIPTION}}" />
+    <meta name="twitter:image" content="{{SITE_URL}}/opengraph-image.png" />
+    <meta name="twitter:image:alt" content="{{SHARE_IMAGE_ALT}}" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/app/editor/entry.tsx"></script>
+  </body>
+</html>

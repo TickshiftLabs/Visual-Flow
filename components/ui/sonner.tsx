@@ -1,5 +1,3 @@
-"use client";
-
 import type React from "react";
 import { Toaster as Sonner, ToasterProps } from "sonner";
 

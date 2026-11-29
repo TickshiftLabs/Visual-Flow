@@ -36,7 +36,7 @@ There is no server side. Parsing, layout and drawing all happen in your browser,
 
 ## Run it locally
 
-You need Node.js 20 or newer.
+You need Node.js 20.19 or newer (or 22.12 or newer).
 
 ```bash
 git clone https://github.com/TickshiftLabs/Visual-Flow.git
@@ -49,6 +49,13 @@ Then open [http://localhost:3000](http://localhost:3000). No environment variabl
 
 Sample files to try are in [`samples/`](samples), from a small order to a 50-order export.
 
+To build the site as static files and look at the result:
+
+```bash
+npm run build       # writes dist/
+npm run preview     # serves dist/ on http://localhost:4173
+```
+
 ## Tests
 
 ```bash
@@ -60,7 +67,7 @@ The browser tests use your installed Google Chrome and start the dev server them
 
 ## Built with
 
-- [Next.js 16](https://nextjs.org) and [React 19](https://react.dev), with [Tailwind CSS 4](https://tailwindcss.com)
+- [Vite](https://vite.dev) and [React 19](https://react.dev), with [Tailwind CSS 4](https://tailwindcss.com)
 - [React Flow](https://reactflow.dev) and [dagre](https://github.com/dagrejs/dagre) for the graph and its layout
 - [three.js](https://threejs.org) for the 3D view
 - [Monaco Editor](https://microsoft.github.io/monaco-editor/) for the code panel
@@ -70,8 +77,10 @@ The browser tests use your installed Google Chrome and start the dev server them
 ## Project layout
 
 ```
+index.html            the landing page, served at /
+editor.html           the editor, served at /editor
 app/
-  page.tsx            landing page (sections in landing-page/components)
+  landing-page/       the landing page (sections in components/)
   editor/             the editor
     components/
       Layout/         top bar, menus, status bar, settings
@@ -82,7 +91,7 @@ store/                app state (Zustand)
 utils/                export, share links, storage
 e2e/                  browser tests
 samples/              example JSON files
-scripts/              records the landing page's demo clips
+scripts/              prerenders the landing page; records its demo clips
 ```
 
 ## Support

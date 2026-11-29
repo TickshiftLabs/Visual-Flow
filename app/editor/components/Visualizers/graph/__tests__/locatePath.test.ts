@@ -69,7 +69,7 @@ describe("locatePath", () => {
     for (const node of graph.nodes) {
       const found = slice(text, node.path)!;
       // Strip a leading `"key": ` so only the value remains.
-      const value = found.replace(/^"(?:[^"\\]|\\.)*":\s*(?=[\[{])/, "");
+      const value = found.replace(/^"(?:[^"\\]|\\.)*":\s*(?=[[{])/, "");
       expect(JSON.parse(value)).toEqual(getAtPath(doc, node.path));
     }
   });

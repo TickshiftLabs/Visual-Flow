@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { expect, test as base, type Locator, type Page } from "@playwright/test";
 
 const sample = (name: string) =>
-  readFileSync(join(__dirname, "..", "samples", name), "utf8").trimEnd();
+  readFileSync(join(import.meta.dirname, "..", "samples", name), "utf8").trimEnd();
 
 /** 37 lines, 8 graph nodes. */
 export const MISSION = sample("mission-demo.json");

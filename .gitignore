@@ -15,12 +15,8 @@
 /test-results
 /playwright-report
 
-# next.js
-/.next/
-/out/
-
-# production
-/build
+# production build
+/dist
 
 # misc
 .DS_Store
@@ -40,7 +36,6 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
-next-env.d.ts
 
 # brainstorm mockups
 .superpowers/

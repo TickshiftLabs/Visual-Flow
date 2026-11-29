@@ -188,7 +188,7 @@ export default function Graph3D({
       render: () => snapshot(state.current!),
     });
 
-    if (process.env.NODE_ENV !== "production") {
+    if (import.meta.env.DEV) {
       // Lets browser tests find where a node is drawn on screen.
       (window as any).__vf3d = {
         screenPosition(id: string) {
@@ -219,7 +219,7 @@ export default function Graph3D({
       renderer.dispose();
       el.replaceChildren();
       state.current = null;
-      if (process.env.NODE_ENV !== "production") delete (window as any).__vf3d;
+      if (import.meta.env.DEV) delete (window as any).__vf3d;
     };
     // `zoomable` is fixed for the life of the component.
     // eslint-disable-next-line react-hooks/exhaustive-deps

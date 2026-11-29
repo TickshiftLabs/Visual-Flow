@@ -6,6 +6,9 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  /* The two typefaces, loaded in app/styles.ts. */
+  --font-inter-tight: "Inter Tight Variable";
+  --font-jetbrains-mono: "JetBrains Mono Variable";
 }
 
 @theme inline {

@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://visualflow.tickshift.dev/sitemap.xml

@@ -1,5 +1,3 @@
-"use client";
-
 import { useEffect, useRef } from "react";
 import LeftPanel from "./components/Panel/LeftPanel";
 import Footer from "./components/Layout/Footer";
@@ -15,7 +13,7 @@ import { useJsonStore } from "@/store/useJsonStore";
 import { NARROW_QUERY } from "@/hooks/useIsNarrow";
 import { useSharedLink } from "@/hooks/useSharedLink";
 
-export default function Home() {
+export default function Editor() {
   const {
     jsonData,
     setJsonData,

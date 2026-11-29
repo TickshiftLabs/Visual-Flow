@@ -37,6 +37,5 @@ export default defineConfig({
     url: "http://localhost:3000",
     reuseExistingServer: true,
     timeout: 120_000,
-    // Paid features (image export) are tested without an account.
   },
 });

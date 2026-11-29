@@ -1,13 +1,21 @@
-import nextVitals from "eslint-config-next/core-web-vitals";
-import nextTs from "eslint-config-next/typescript";
+import js from "@eslint/js";
+import globals from "globals";
+import reactHooks from "eslint-plugin-react-hooks";
+import tseslint from "typescript-eslint";
 
-const eslintConfig = [
-  ...nextVitals,
-  ...nextTs,
+export default tseslint.config(
+  { ignores: ["dist/**", "coverage/**", "jest.config.cjs", "test-results/**", "playwright-report/**", "private/**"] },
+  js.configs.recommended,
+  ...tseslint.configs.recommended,
+  reactHooks.configs.flat.recommended,
   {
+    languageOptions: { globals: { ...globals.browser, ...globals.node } },
     rules: {
       "@typescript-eslint/no-explicit-any": "off",
       "@typescript-eslint/no-unused-vars": "off",
+      // The SVG exporters strip control characters on purpose.
+      "no-control-regex": "off",
+      "no-empty": ["error", { allowEmptyCatch: true }],
     },
   },
   {
@@ -15,7 +23,4 @@ const eslintConfig = [
     files: ["e2e/**"],
     rules: { "react-hooks/rules-of-hooks": "off" },
   },
-  { ignores: [".next/**", "next-env.d.ts", "jest.config.js", "test-results/**", "playwright-report/**", "private/**"] },
-];
-
-export default eslintConfig;
+);

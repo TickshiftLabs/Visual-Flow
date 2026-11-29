@@ -1,6 +1,3 @@
-"use client";
-
-import Link from "next/link";
 import Logo from "@/components/Logo";
 import { LAB_NAME, LAB_URL, SUPPORT_URL } from "@/constants/site";
 import { Btn, GITHUB_URL, WRAP } from "./parts";
@@ -31,9 +28,15 @@ export default function Header() {
       <div className={`${WRAP} flex h-[60px] items-center gap-7 text-sm`}>
         {/* Already on this page, so the link alone wouldn't move anything. */}
         <div className="mr-auto flex items-center gap-3">
-          <Link href="/" onClick={() => window.scrollTo({ top: 0 })}>
+          <a
+            href="/"
+            onClick={(e) => {
+              e.preventDefault();
+              window.scrollTo({ top: 0 });
+            }}
+          >
             <Logo animated />
-          </Link>
+          </a>
           {/* Who makes it. Hidden on the narrowest screens, where the footer says it instead. */}
           <a
             href={LAB_URL}

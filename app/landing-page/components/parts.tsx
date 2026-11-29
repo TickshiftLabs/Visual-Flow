@@ -1,4 +1,3 @@
-import Link from "next/link";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
@@ -48,21 +47,14 @@ export function Btn({
     className
   );
 
-  if (external || href.startsWith("#")) {
-    return (
-      <a
-        href={href}
-        className={classes}
-        {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
-      >
-        {children}
-      </a>
-    );
-  }
   return (
-    <Link href={href} className={classes}>
+    <a
+      href={href}
+      className={classes}
+      {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
+    >
       {children}
-    </Link>
+    </a>
   );
 }
 

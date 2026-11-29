@@ -1,4 +1,3 @@
-"use client";
 import { toast as sonnerToast, type ExternalToast } from "sonner";
 import { Check, CircleAlert, Info } from "lucide-react";
 import React from "react";

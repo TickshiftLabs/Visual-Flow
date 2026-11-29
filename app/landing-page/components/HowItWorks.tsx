@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Mono, SectionHead, WRAP } from "./parts";
 import Reveal from "./Reveal";
 
@@ -44,12 +43,13 @@ export default function HowItWorks() {
             ))}
           </ol>
           <div className="overflow-hidden rounded-xl border border-vf-rule bg-vf-bg2">
-            <Image
+            <img
               src="/demos/graph-closeup.png"
               alt="Close-up of the graph: a root node linked to a customer node and two item nodes, with the first item selected"
               width={1284}
               height={832}
-              sizes="(max-width: 768px) 100vw, 560px"
+              loading="lazy"
+              decoding="async"
               className="block h-auto w-full"
             />
           </div>

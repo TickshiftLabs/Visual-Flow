@@ -1,5 +1,4 @@
 import React, { useEffect, useRef } from "react";
-import Link from "next/link";
 import { Heart } from "lucide-react";
 import { SUPPORT_URL } from "@/constants/site";
 import Logo from "@/components/Logo";
@@ -38,9 +37,9 @@ export default function Header() {
 
   return (
     <header className="relative flex h-12 shrink-0 items-center gap-1 border-b border-vf-rule bg-vf-bg pl-3.5 pr-3">
-      <Link href="/" className="mr-3">
+      <a href="/" className="mr-3">
         <Logo wordClassName="max-sm:hidden" />
-      </Link>
+      </a>
 
       <FileMenu />
       <EditMenu />

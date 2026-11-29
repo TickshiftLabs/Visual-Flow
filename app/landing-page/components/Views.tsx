@@ -1,8 +1,5 @@
-"use client";
-
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
-import dynamic from "next/dynamic";
-import Image from "next/image";
+import { lazyClient } from "@/lib/lazyClient";
 import ImageLightbox from "./ImageLightbox";
 import { Mono, SectionHead, WRAP } from "./parts";
 import Reveal from "./Reveal";
@@ -26,18 +23,18 @@ function FrameNote({ children }: { children: React.ReactNode }) {
   );
 }
 
-const loading = () => <FrameNote>loading…</FrameNote>;
-const Graph = dynamic(
+const Loading = () => <FrameNote>loading…</FrameNote>;
+const Graph = lazyClient(
   () => import("@/app/editor/components/Visualizers/JsonFlowChart"),
-  { ssr: false, loading }
+  Loading
 );
-const Tree = dynamic(
+const Tree = lazyClient(
   () => import("@/app/editor/components/Visualizers/TreeView"),
-  { ssr: false, loading }
+  Loading
 );
-const Graph3D = dynamic(
+const Graph3D = lazyClient(
   () => import("@/app/editor/components/Visualizers/Graph3D"),
-  { ssr: false, loading }
+  Loading
 );
 
 /** Small enough to read as a graph, deep enough to be interesting in 3D. */
@@ -238,11 +235,12 @@ export default function Views() {
                       aria-label={`Enlarge the ${v.label} view`}
                       className={`${frame} block aspect-[1194/1494] w-full cursor-zoom-in`}
                     >
-                      <Image
+                      <img
                         src={`/demos/view-${v.still}-tall.png`}
                         alt={v.alt}
                         {...TALL}
-                        sizes="(max-width: 767px) 84vw, 1px"
+                        loading="lazy"
+                        decoding="async"
                         className="h-full w-full"
                       />
                       <span className="absolute bottom-2.5 right-2.5 rounded-full border border-vf-line bg-vf-panel/90 px-2.5 py-1 font-vf-mono text-[11px] text-vf-dim">

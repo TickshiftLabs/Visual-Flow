@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo } from "react";
-import dynamic from "next/dynamic";
+import { lazyClient } from "@/lib/lazyClient";
 import JsonFlowChart from "../Visualizers/JsonFlowChart";
 import TreeView from "../Visualizers/TreeView";
 import Inspector from "./Inspector";
@@ -9,14 +9,14 @@ import { useFileOperations } from "@/hooks/useFileOperations";
 import { SAMPLE_FILE_NAME, SAMPLE_JSON } from "@/constants/sampleJson";
 
 // The 3D library is large, so it's only downloaded when the 3D view is opened.
-const Graph3D = dynamic(() => import("../Visualizers/Graph3D"), {
-  ssr: false,
-  loading: () => (
+const Graph3D = lazyClient(
+  () => import("../Visualizers/Graph3D"),
+  () => (
     <div className="grid h-full place-items-center font-vf-mono text-xs text-vf-dim">
       loading 3D view…
     </div>
-  ),
-});
+  )
+);
 
 const VIEWS: Array<{ id: ViewMode; label: string }> = [
   { id: "graph", label: "Graph" },
