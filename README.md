@@ -91,7 +91,7 @@ store/                app state (Zustand)
 utils/                export, share links, storage
 e2e/                  browser tests
 samples/              example JSON files
-scripts/              prerenders the landing page; records its demo clips
+scripts/              prerenders the landing page at build time
 ```
 
 ## Support

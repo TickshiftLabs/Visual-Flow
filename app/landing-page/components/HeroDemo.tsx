@@ -1,8 +1,7 @@
 import { useEffect, useRef } from "react";
 
 /**
- * The hero's demo clips: silent, looping, recorded from the real editor
- * (scripts/record-demo.mjs).
+ * The hero's demo clips: silent, looping, recorded from the real editor.
  *
  * There are two, and CSS shows one of them:
  * - wide screens get the whole editor (code, views, inspector). One 2400px
