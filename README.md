@@ -2,7 +2,7 @@
 
 **See the shape of your JSON.** Paste any JSON and explore it as a graph, a foldable tree or a 3D model. It's free, needs no account, and nothing leaves your browser.
 
-**[Open the editor →](https://visualflow.tickshift.dev/editor)** &nbsp;·&nbsp; [Try it with a sample file](https://visualflow.tickshift.dev/editor#s=dVFBTsMwEPxKtOdUCikCkRsnQL0BJ3APS7JqDI43stdUEerfke0QUiROlnbGM7OzX_AJzUUJ79DAl7JFoWDQ3mu2CppCwW1w7HBzraDMqBeU4DPo2566YKhbUIPBtn1Ek1j6oIUyfcfBcZi5ETpq2_Exg3VVX2-q7ebi8rm6aeqqqaqXNZVQenJ3HNniAkXgNLt-Uq9bQ2e2FofZ9h5NO7EtHh5Wel7wQGmN7TIbcTKM3e4Qx_W2qtYeraOU9DWzZ59zp9sOi0eaom75izvO0RS0PAxoO3IKMpzF_1HbkX3XxRMK_yM3asOySMVnP4edNzkrRKZx_udRyJh0lmV3dm9aVvw4-9A2SSjwwW78ZNveseV4_VUeNKIldLQbIveqTq39rqZAWy8uDGQl9T0XmJABD7GMlZofqRXHA8kfwGGHS2_79WXwjV2KboMxyp6ghCM0cHA49lCCh-b1pxAo86KwP30D) &nbsp;·&nbsp; [Sponsor ♥](https://github.com/sponsors/samizak)
+**[Open the editor →](https://visualflow.tickshift.dev/editor)** &nbsp;·&nbsp; [Try it with a sample file](https://visualflow.tickshift.dev/editor#s=dVFBTsMwEPxKtOdUCikCkRsnQL0BJ3APS7JqDI43stdUEerfke0QUiROlnbGM7OzX_AJzUUJ79DAl7JFoWDQ3mu2CppCwW1w7HBzraDMqBeU4DPo2566YKhbUIPBtn1Ek1j6oIUyfcfBcZi5ETpq2_Exg3VVX2-q7ebi8rm6aeqqqaqXNZVQenJ3HNniAkXgNLt-Uq9bQ2e2FofZ9h5NO7EtHh5Wel7wQGmN7TIbcTKM3e4Qx_W2qtYeraOU9DWzZ59zp9sOi0eaom75izvO0RS0PAxoO3IKMpzF_1HbkX3XxRMK_yM3asOySMVnP4edNzkrRKZx_udRyJh0lmV3dm9aVvw4-9A2SSjwwW78ZNveseV4_VUeNKIldLQbIveqTq39rqZAWy8uDGQl9T0XmJABD7GMlZofqRXHA8kfwGGHS2_79WXwjV2KboMxyp6ghCM0cHA49lCCh-b1pxAo86KwP30D) &nbsp;·&nbsp; [Watch the 1-minute film ▶](https://www.youtube.com/watch?v=u_oYSbipw2E) &nbsp;·&nbsp; [Sponsor ♥](https://github.com/sponsors/samizak)
 
 ![Visual Flow turning a JSON file into a graph, a tree and a 3D model](docs/demo.gif)
 

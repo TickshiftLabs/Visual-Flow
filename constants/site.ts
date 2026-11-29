@@ -10,6 +10,9 @@ export const SITE_DESCRIPTION =
 
 export const GITHUB_URL = "https://github.com/TickshiftLabs/Visual-Flow";
 
+/** The one-minute product film on the lab's YouTube channel. */
+export const FILM_URL = "https://www.youtube.com/watch?v=u_oYSbipw2E";
+
 /** The lab that makes Visual Flow. Shown as "by Tickshift Labs" in the header and footer. */
 export const LAB_NAME = "Tickshift Labs";
 export const LAB_URL = "https://tickshift.dev";

@@ -1,4 +1,5 @@
 import type React from "react";
+import { FILM_URL } from "@/constants/site";
 import HeroDemo from "./HeroDemo";
 import { Btn, Mono, WRAP } from "./parts";
 
@@ -46,6 +47,24 @@ export default function Hero() {
             How it works
           </Btn>
         </div>
+        <a
+          href={FILM_URL}
+          target="_blank"
+          rel="noreferrer"
+          style={{ "--i": 4 } as React.CSSProperties}
+          className="vf-enter mt-5 inline-flex items-center gap-2 text-sm text-vf-dim transition-colors hover:text-vf-text"
+        >
+          {/* Drawn, like the arrow above, so it sits on the line. */}
+          <svg
+            aria-hidden
+            viewBox="0 0 10 10"
+            className="h-[0.7em] w-[0.7em] text-vf-acc"
+            fill="currentColor"
+          >
+            <path d="M2 1v8l7-4z" />
+          </svg>
+          Watch the 1-minute film
+        </a>
       </header>
 
       {/* On screen at load, so it joins the entrance instead of the scroll reveal. */}

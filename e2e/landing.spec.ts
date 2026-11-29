@@ -19,6 +19,14 @@ test("landing page shows the product and leads to the editor", async ({ page }) 
   await expect(page).toHaveURL(/\/editor$/);
 });
 
+test("the hero links to the product film on YouTube, in a new tab", async ({ page }) => {
+  await page.goto("/");
+  const film = page.locator("main header").getByRole("link", { name: "Watch the 1-minute film" });
+  await expect(film).toBeVisible();
+  await expect(film).toHaveAttribute("href", "https://www.youtube.com/watch?v=u_oYSbipw2E");
+  await expect(film).toHaveAttribute("target", "_blank");
+});
+
 test("views section on a wide screen: three live views sharing a selection", async ({ page }) => {
   await page.goto("/");
   const section = page.locator("#views");
