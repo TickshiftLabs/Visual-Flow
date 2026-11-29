@@ -51,7 +51,7 @@
         </a>
       </header>
 
-      <main class="grid flex-1 items-center gap-x-14 gap-y-12 py-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)]">
+      <main class="grid flex-1 content-center items-center gap-x-14 gap-y-12 py-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)]">
         <div>
           <p class="font-vf-mono text-[12.5px] tracking-[0.02em] text-vf-dim">404 / not found</p>
           <h1 class="mt-3 text-[clamp(34px,5.4vw,56px)] font-semibold leading-[1.05] tracking-[-0.03em]">
@@ -75,19 +75,20 @@
           <div class="flex items-center gap-4 border-b border-vf-rule bg-vf-bg2 px-3.5 py-2.5 font-vf-mono text-[11px] text-vf-dim">
             <span class="flex items-center gap-1.5"><i class="block size-2 rounded-[2px] bg-[#c8f169]"></i>root</span>
             <span class="flex items-center gap-1.5"><i class="block size-2 rounded-[2px] border border-dashed border-[#f29a9a]"></i>missing</span>
-            <span class="ml-auto text-vf-faint">1 node · 1 unresolved</span>
+            <span class="ml-auto whitespace-nowrap text-vf-faint max-[380px]:hidden">1 node · 1 unresolved</span>
           </div>
 
-          <div class="flex items-start justify-center px-4 py-12 font-vf-mono text-[11px] sm:px-8 sm:py-16 sm:text-xs">
+          <!-- The two cards share the width that is there, so the graph fits any screen. -->
+          <div class="flex items-start justify-center px-3 py-12 font-vf-mono text-[11px] sm:px-8 sm:py-16 sm:text-xs">
             <!-- The request, as a root node. Rows are 28px tall, like the editor's. -->
-            <div class="w-[172px] shrink-0 rounded-[9px] border border-vf-acc bg-vf-panel sm:w-[210px]">
+            <div class="min-w-0 max-w-[210px] flex-[1.4] rounded-[9px] border border-vf-acc bg-vf-panel">
               <div class="flex h-[30px] items-center gap-2 border-b border-vf-rule px-2.5 text-vf-text">
                 <i class="block size-2 shrink-0 rounded-[2px] bg-[#c8f169]"></i>
                 <span>root</span>
                 <span class="ml-auto text-[11px] text-vf-faint">{3}</span>
               </div>
               <div class="flex h-7 items-center justify-between gap-3 px-2.5">
-                <span class="text-vf-dim">status</span>
+                <span class="shrink-0 text-vf-dim">status</span>
                 <span class="text-[#8ab4ff]">404</span>
               </div>
               <div class="flex h-7 items-center justify-between gap-3 border-t border-vf-rule px-2.5">
@@ -95,24 +96,24 @@
                 <span id="nf-path" class="truncate text-[#e6c08a]">"/…"</span>
               </div>
               <div class="flex h-7 items-center justify-between gap-3 border-t border-vf-rule px-2.5">
-                <span class="text-vf-dim">page</span>
-                <span class="text-vf-faint">{?} →</span>
+                <span class="shrink-0 text-vf-dim">page</span>
+                <span class="whitespace-nowrap text-vf-faint">{?} →</span>
               </div>
             </div>
 
             <!-- From the "page" row (centre 100px down) to the missing node (centre 44px down). -->
-            <svg viewBox="0 0 100 116" preserveAspectRatio="none" class="h-[116px] w-7 shrink-0 sm:w-24" fill="none">
+            <svg viewBox="0 0 100 116" preserveAspectRatio="none" class="h-[116px] w-5 shrink-0 sm:w-20 lg:w-12 xl:w-24" fill="none">
               <path class="nf-edge" d="M0 100 C 55 100, 45 44, 100 44" stroke="#c8f169" stroke-width="1.5" vector-effect="non-scaling-stroke" />
             </svg>
 
             <!-- The page that isn't there. -->
-            <div class="mt-[15px] w-[124px] shrink-0 rounded-[9px] border border-dashed border-[#f29a9a]/70 bg-vf-bg2 sm:w-[160px]">
+            <div class="mt-[15px] min-w-0 max-w-[160px] flex-1 rounded-[9px] border border-dashed border-[#f29a9a]/70 bg-vf-bg2">
               <div class="flex h-[30px] items-center gap-2 border-b border-dashed border-vf-line px-2.5 text-vf-dim">
                 <i class="block size-2 shrink-0 rounded-[2px] border border-dashed border-[#f29a9a]"></i>
                 <span>page</span>
                 <span class="ml-auto text-[11px] text-vf-faint">{0}</span>
               </div>
-              <div class="flex h-7 items-center px-2.5 text-[#f29a9a]">undefined</div>
+              <div class="flex h-7 items-center truncate px-2.5 text-[#f29a9a]">undefined</div>
             </div>
           </div>
 
