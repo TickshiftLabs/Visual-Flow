@@ -37,7 +37,8 @@ export default defineConfig({
     // The 3D library is about 510 kB and is only fetched when the 3D view opens.
     chunkSizeWarningLimit: 600,
     rolldownOptions: {
-      // editor.html is served at /editor (see "cleanUrls" in vercel.json).
+      // editor.html is served at /editor. The host must map /editor to
+      // editor.html; most static hosts do, some need a setting for it.
       input: { index: "index.html", editor: "editor.html" },
     },
   },
