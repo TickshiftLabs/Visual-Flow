@@ -79,6 +79,7 @@ The browser tests use your installed Google Chrome and start the dev server them
 ```
 index.html            the landing page, served at /
 editor.html           the editor, served at /editor
+404.html              shown for any other address
 app/
   landing-page/       the landing page (sections in components/)
   editor/             the editor

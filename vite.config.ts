@@ -39,7 +39,8 @@ export default defineConfig({
     rolldownOptions: {
       // editor.html is served at /editor. The host must map /editor to
       // editor.html; most static hosts do, some need a setting for it.
-      input: { index: "index.html", editor: "editor.html" },
+      // 404.html is what the host shows for any address that isn't a page.
+      input: { index: "index.html", editor: "editor.html", notFound: "404.html" },
     },
   },
 });
