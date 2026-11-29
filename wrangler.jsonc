@@ -1,0 +1,10 @@
+{
+  // Cloudflare settings: the site is the static files that `npm run build` writes to dist/.
+  "name": "visual-flow",
+  "compatibility_date": "2026-11-29",
+  "assets": {
+    "directory": "./dist/",
+    // Any address that isn't a page gets dist/404.html.
+    "not_found_handling": "404-page"
+  }
+}

@@ -37,8 +37,7 @@ export default defineConfig({
     // The 3D library is about 510 kB and is only fetched when the 3D view opens.
     chunkSizeWarningLimit: 600,
     rolldownOptions: {
-      // editor.html is served at /editor. The host must map /editor to
-      // editor.html; most static hosts do, some need a setting for it.
+      // editor.html is served at /editor, which Cloudflare does by default.
       // 404.html is what the host shows for any address that isn't a page.
       input: { index: "index.html", editor: "editor.html", notFound: "404.html" },
     },
