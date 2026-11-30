@@ -52,18 +52,21 @@ export default function Hero() {
           target="_blank"
           rel="noreferrer"
           style={{ "--i": 4 } as React.CSSProperties}
-          className="vf-enter mt-5 inline-flex items-center gap-2 text-sm text-vf-dim transition-colors hover:text-vf-text"
+          className="vf-enter group mt-6 inline-flex items-center gap-2.5 text-base font-medium text-vf-text"
         >
-          {/* Drawn, like the arrow above, so it sits on the line. */}
-          <svg
+          {/* A small round play button, so the link reads as a link and not as small print. */}
+          <span
             aria-hidden
-            viewBox="0 0 10 10"
-            className="h-[0.7em] w-[0.7em] text-vf-acc"
-            fill="currentColor"
+            className="grid size-7 place-items-center rounded-full border border-vf-dim transition-colors group-hover:border-vf-acc group-hover:bg-vf-acc group-hover:text-vf-bg"
           >
-            <path d="M2 1v8l7-4z" />
-          </svg>
-          Watch the 1-minute film
+            {/* Nudged right: a triangle looks off-centre when centred by its box. */}
+            <svg viewBox="0 0 10 10" className="ml-0.5 size-[9px]" fill="currentColor">
+              <path d="M1 0v10l9-5z" />
+            </svg>
+          </span>
+          <span className="underline-offset-4 group-hover:underline">
+            Watch the 1-minute film
+          </span>
         </a>
       </header>
 
