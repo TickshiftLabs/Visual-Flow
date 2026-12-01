@@ -76,7 +76,7 @@ test.describe("on a phone", () => {
     const first = stills.first();
     await expect(first).toBeVisible();
     const shape = await first.evaluate((img: HTMLImageElement) => {
-      const frame = img.parentElement!.getBoundingClientRect();
+      const frame = img.closest("button")!.getBoundingClientRect();   // the frame is the button (the <picture> between makes no box)
       return {
         loaded: img.naturalWidth > 0,
         image: img.naturalWidth / img.naturalHeight,
@@ -95,6 +95,30 @@ test.describe("on a phone", () => {
     await expect(dialog.locator("img")).toBeVisible();
     await page.keyboard.press("Escape");
     await expect(dialog).toBeHidden();
+  });
+});
+
+test.describe("pictures", () => {
+  test.use({ viewport: { width: 390, height: 800 } });
+
+  test("the landing page's screenshots come as AVIF, enlarged ones too", async ({ page }) => {
+    await page.goto("/");
+    const section = page.locator("#views");
+    await section.scrollIntoViewIfNeeded();
+    const stills = section.locator("button img");
+    await expect(stills).toHaveCount(3);
+    await page.locator("#how").scrollIntoViewIfNeeded();
+    const closeup = page.locator('img[src="/demos/graph-closeup.png"]');
+    for (const img of [...(await stills.all()), closeup]) {
+      await img.evaluate((i: HTMLImageElement) => { i.loading = "eager"; });
+      await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.naturalWidth)).toBeGreaterThan(0);
+      expect(await img.evaluate((i: HTMLImageElement) => i.currentSrc)).toMatch(/\.avif$/);
+    }
+    await section.scrollIntoViewIfNeeded();
+    await section.getByRole("button", { name: "Enlarge the Graph view" }).click();
+    const big = page.getByRole("dialog").locator("img");
+    await expect.poll(() => big.evaluate((i: HTMLImageElement) => i.naturalWidth)).toBeGreaterThan(0);
+    expect(await big.evaluate((i: HTMLImageElement) => i.currentSrc)).toMatch(/view-graph\.avif$/);
   });
 });
 

@@ -1,4 +1,4 @@
-import { Mono, SectionHead, WRAP } from "./parts";
+import { Mono, Picture, SectionHead, WRAP } from "./parts";
 import Reveal from "./Reveal";
 
 const steps = [
@@ -43,7 +43,7 @@ export default function HowItWorks() {
             ))}
           </ol>
           <div className="overflow-hidden rounded-xl border border-vf-rule bg-vf-bg2">
-            <img
+            <Picture
               src="/demos/graph-closeup.png"
               alt="Close-up of the graph: a root node linked to a customer node and two item nodes, with the first item selected"
               width={1284}

@@ -1,5 +1,6 @@
 import * as Dialog from "@radix-ui/react-dialog";
 import type { ReactNode } from "react";
+import { Picture } from "./parts";
 
 interface ImageLightboxProps {
   src: string;
@@ -43,7 +44,7 @@ export default function ImageLightbox({
           </div>
           {/* Scrolls both ways; the image keeps its height so text stays readable. */}
           <div className="min-h-0 flex-1 overflow-auto overscroll-contain px-4 pb-4">
-            <img
+            <Picture
               src={src}
               alt={alt}
               width={width}

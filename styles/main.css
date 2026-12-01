@@ -40,6 +40,15 @@
   }
 }
 
+/* Screenshots offer an AVIF first (the Picture component). The <picture> makes no box of its own, so each image lays
+   out exactly as a bare <img> would, and its <source> takes no room. */
+picture {
+  display: contents;
+}
+picture > source {
+  display: none;
+}
+
 body {
   background: var(--background);
   color: var(--foreground);

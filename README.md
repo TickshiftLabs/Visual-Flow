@@ -4,7 +4,7 @@
 
 **[Open the editor →](https://visualflow.tickshift.dev/editor)** &nbsp;·&nbsp; [Try it with a sample file](https://visualflow.tickshift.dev/editor#s=dVFBTsMwEPxKtOdUCikCkRsnQL0BJ3APS7JqDI43stdUEerfke0QUiROlnbGM7OzX_AJzUUJ79DAl7JFoWDQ3mu2CppCwW1w7HBzraDMqBeU4DPo2566YKhbUIPBtn1Ek1j6oIUyfcfBcZi5ETpq2_Exg3VVX2-q7ebi8rm6aeqqqaqXNZVQenJ3HNniAkXgNLt-Uq9bQ2e2FofZ9h5NO7EtHh5Wel7wQGmN7TIbcTKM3e4Qx_W2qtYeraOU9DWzZ59zp9sOi0eaom75izvO0RS0PAxoO3IKMpzF_1HbkX3XxRMK_yM3asOySMVnP4edNzkrRKZx_udRyJh0lmV3dm9aVvw4-9A2SSjwwW78ZNveseV4_VUeNKIldLQbIveqTq39rqZAWy8uDGQl9T0XmJABD7GMlZofqRXHA8kfwGGHS2_79WXwjV2KboMxyp6ghCM0cHA49lCCh-b1pxAo86KwP30D) &nbsp;·&nbsp; [Watch the 1-minute film ▶](https://www.youtube.com/watch?v=u_oYSbipw2E) &nbsp;·&nbsp; [Sponsor ♥](https://github.com/sponsors/samizak)
 
-![Visual Flow turning a JSON file into a graph, a tree and a 3D model](docs/demo.gif)
+<picture><source type="image/avif" srcset="docs/demo.avif"><img src="docs/demo.gif" alt="Visual Flow turning a JSON file into a graph, a tree and a 3D model"></picture>
 
 ## Why
 
@@ -14,7 +14,7 @@ JSON you didn't write is hard to read. A response with six levels of nesting tel
 
 | Graph | Tree | 3D |
 |---|---|---|
-| ![Graph view](public/demos/view-graph-tall.png) | ![Tree view](public/demos/view-tree-tall.png) | ![3D view](public/demos/view-3d-tall.png) |
+| <picture><source type="image/avif" srcset="public/demos/view-graph-tall.avif"><img src="public/demos/view-graph-tall.png" alt="Graph view"></picture> | <picture><source type="image/avif" srcset="public/demos/view-tree-tall.avif"><img src="public/demos/view-tree-tall.png" alt="Tree view"></picture> | <picture><source type="image/avif" srcset="public/demos/view-3d-tall.avif"><img src="public/demos/view-3d-tall.png" alt="3D view"></picture> |
 | Node cards with every key and value. Follow the links, fold branches, drag things around. Lays out left to right or top to bottom. | An indented outline you can fold, like a file explorer. The one to use when a file is too big for a graph. | Every object as a point in space. Turn it to get a feel for how big and how deep a file is. |
 
 Your selection and search carry across all three, so you can switch views without losing your place.

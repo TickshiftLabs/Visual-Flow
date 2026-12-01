@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import type { ImgHTMLAttributes, ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
 /** Small monospace label used for section numbers, tags and metadata. */
@@ -73,6 +73,20 @@ export function SectionHead({
         {children}
       </h2>
     </div>
+  );
+}
+
+/**
+ * A screenshot offered as AVIF first (x.avif beside x.png or x.jpg), falling back to the original: browsers that read
+ * AVIF (all current ones) get a file a quarter of the size. The <picture> makes no box of its own (main.css), so the
+ * image is styled and laid out exactly as a bare <img>. Make the AVIF files with: python3 scripts/make-avif.py
+ */
+export function Picture({ src, alt, ...rest }: ImgHTMLAttributes<HTMLImageElement> & { src: string; alt: string }) {
+  return (
+    <picture>
+      <source type="image/avif" srcSet={src.replace(/\.(png|jpg)$/, ".avif")} />
+      <img src={src} alt={alt} {...rest} />
+    </picture>
   );
 }
 

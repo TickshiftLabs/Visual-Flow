@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { lazyClient } from "@/lib/lazyClient";
 import ImageLightbox from "./ImageLightbox";
-import { Mono, SectionHead, WRAP } from "./parts";
+import { Mono, Picture, SectionHead, WRAP } from "./parts";
 import Reveal from "./Reveal";
 
 /**
@@ -235,7 +235,7 @@ export default function Views() {
                       aria-label={`Enlarge the ${v.label} view`}
                       className={`${frame} block aspect-[1194/1494] w-full cursor-zoom-in`}
                     >
-                      <img
+                      <Picture
                         src={`/demos/view-${v.still}-tall.png`}
                         alt={v.alt}
                         {...TALL}
